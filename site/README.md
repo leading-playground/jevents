@@ -6,7 +6,7 @@
 2. Select **Site** to see the month calendar. Open a Tuesday workshop or a Saturday **Photo walk** for the time and location.
 3. Select **Reset** to discard your browser's local changes and reopen the original demo.
 
-[The deployment](deploys/jevents.json) pins JEvents 3.7.3 and makes the monthly calendar the Joomla home page. The small [sample installer](installer/script.php) adds two editable series with 104 occurrences each, starting in the month the snapshot is built. It runs only in a new, single-user CLI build with an empty JEvents calendar. Run `bash site/installer/build.sh` after changing its source and copy the printed SHA-256 into the second extension entry.
+[The deployment](deploys/jevents.json) pins JEvents 3.7.3 and makes the monthly calendar the Joomla home page. The small [sample installer](installer/script.php) adds two editable series with 104 occurrences each, starting in the month the snapshot is built. It runs only in a new, single-user CLI build with an empty JEvents calendar. It also moves the site menu into the header, unpublishes the site login form and copies [the calendar stylesheet](installer/user.css) to Cassiopeia. Run `bash site/installer/build.sh` after changing the installer or its CSS and copy the printed SHA-256 into the second extension entry.
 
 The [branding and toolbar settings](playground.json) and [theme](theme.css) live entirely under `site/` so the engine can receive upstream updates. The calendar icon comes from the JEvents package and the animated loader from Joomla. This is an independent demo.
 

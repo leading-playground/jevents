@@ -12,8 +12,8 @@
     "template": {
       "element": "cassiopeia",
       "params": {
-        "siteTitle": "Event Lab",
-        "siteDescription": "Community workshops and photo walks"
+        "siteTitle": "Welcome to Event Lab",
+        "siteDescription": "Open a Tuesday Joomla workshop or a Saturday Photo walk to see the time and meeting place."
       }
     },
     "menus": [
@@ -35,8 +35,8 @@
         "sha256": "89aec9d5283d912b3f1f39c8bc76a53308b4e57c6b87c934f337c4163b8e07fb"
       },
       {
-        "url": "https://raw.githubusercontent.com/leading-playground/jevents/main/site/installer/eventlab-1.0.0.zip",
-        "sha256": "136914ffece2bff83f70c92e95525b9bfe8764347a311b43837b62c4dc68d0f3"
+        "url": "https://raw.githubusercontent.com/leading-playground/jevents/main/site/installer/eventlab-1.1.0.zip",
+        "sha256": "518f27da595a3767ae154930a2c154160b9a27dd5189f3f92842f5495d8847b8"
       }
     ]
   }

@@ -1,0 +1,111 @@
+/* Event Lab, applied only to the public Cassiopeia template. */
+body.com_jevents {
+  --ink: #102e40;
+  --accent: #096759;
+  --line: #d6e3e7;
+  color: var(--ink);
+  background: #f4f8fa;
+  font-family: system-ui, sans-serif;
+}
+.com_jevents .container-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.4rem max(1rem, 50% - 660px);
+  background: radial-gradient(ellipse at 90% 150%, #16786f, transparent 60%), #0f3147;
+}
+.container-header .grid-child, .container-header .navbar-brand { padding: 0; margin: 0; }
+.container-header .navbar-brand { white-space: normal; line-height: 1.2; }
+.container-header .navbar-brand a {
+  font-size: clamp(1.55rem, 3vw, 2.15rem);
+  font-weight: 740;
+  letter-spacing: -.035em;
+  text-decoration: none;
+}
+.container-header .site-description { margin-top: .4rem; line-height: 1.5; color: #d3eeef; }
+.container-header .mod-menu > li > a {
+  display: inline-block;
+  border: 1px solid #9ce7d8;
+  border-radius: .55rem;
+  padding: .55rem 1rem;
+  color: white;
+  font-weight: 600;
+}
+.container-header .mod-menu > li::after { display: none; }
+.container-header .mod-menu > li > a:hover { color: #123244; background: #d1fff3; }
+.view-month .mod-breadcrumbs { display: none; }
+.com_jevents main h2 { font-size: 1.45rem; letter-spacing: -.025em; }
+
+#jevents_body {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 8px 24px #0d344009;
+}
+#jevents_body .month_date { padding: 0; margin-bottom: .75rem; font-weight: 675; }
+#jevents_body .month_title { font-size: 1.5rem; letter-spacing: -.025em; }
+#jevents_body .month_title_year { font-size: 1.25rem; font-weight: 500; color: #526d7c; }
+#jevents_body .nav-items > div { border: 0; margin: 0; padding: 0; }
+#jevents_body .nav-items > div a {
+  display: inline-block;
+  padding: .35rem .8rem;
+  font-size: .9rem;
+  font-weight: 600;
+  border-radius: .45rem;
+  background: #eff5f6;
+  color: var(--ink);
+}
+#jevents_body .nav-items div.active a,
+#jevents_body .nav-items div.active a:hover,
+#jevents_body .nav-items > div a:hover,
+#jevents_body .cal_today a.cal_daylink,
+#jevents_body .cal_today a.cal_daylink:hover,
+#jevents_body .jev_monthv :is(.previousmonth, .nextmonth) {
+  color: white;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+#jevents_body .jev_monthv .currentmonth { border-color: var(--line); }
+#jevents_body .jev_monthv .jev_header2 { display: grid; grid-template-columns: 1fr 1.8fr 1fr; height: auto; }
+#jevents_body .jev_monthv .jev_header2 > div { width: auto; margin: 0; line-height: 1.9rem; font-size: .9rem; }
+#jevents_body .jev_monthv .jev_header2 a { font-size: .88rem; font-weight: 600; }
+#jevents_body .cal_top_day_names td { padding: .4rem; }
+#jevents_body .cal_daysnames span { color: #526d7c; font-size: .8rem; }
+#jevents_body .cal_table, #jevents_body .cal_cell_rows td { border: 1px solid var(--line); }
+#jevents_body .cal_cell_rows td { padding: .4rem; font-size: .83rem; }
+#jevents_body .cal_daysoutofmonth { background: #f0f5f7; color: #657c89; }
+#jevents_body .cal_today { background: #ecfaf6; }
+#jevents_body .cal_table a.cal_daylink { font-size: .85rem; }
+#jevents_body .month_cell_st { border-bottom: none !important; border-radius: .3rem; background: #e1f4f4; }
+#jevents_body .cal_table a.cal_titlelink {
+  padding: .33rem .45rem;
+  font-size: .83rem;
+  font-weight: 650;
+  line-height: 1.3;
+  color: #114757;
+}
+#jevents_body .cal_table a.cal_titlelink:hover { text-decoration: underline; background: #c8ecec; }
+@media (max-width: 700px) {
+  .com_jevents .container-header { grid-template-columns: 1fr; gap: .4rem; padding-block: 1rem; }
+  .container-header .site-description { font-size: .9rem; }
+  #jevents_body { padding: .5rem; }
+  #jevents_body .nav-items > div { margin-bottom: .3rem; }
+  #jevents_body .jev_monthv .jev_header2 { grid-template-columns: 1fr 1.35fr 1fr; }
+  #jevents_body .jev_monthv .jev_header2 > div, #jevents_body .jev_monthv .jev_header2 a { font-size: .75rem; }
+}
+@media (max-width: 700px) {
+  .com_jevents .site-grid { display:block; padding:0 .6rem; }
+  .com_jevents :is(.container-component, main, #jevents_body, .jev_monthv) {
+    min-width:0; width:100%; max-width:100%; box-sizing:border-box;
+  }
+  #jevents_body { overflow-x:auto; }
+  #jevents_body .cal_table { width:100%; min-width:0; table-layout:fixed; }
+  #jevents_body .cal_table td { padding-inline:.12rem; min-width:0; }
+  #jevents_body .cal_daysnames span { font-size:.69rem; }
+  #jevents_body .cal_table a.cal_titlelink {
+    display:block; white-space:nowrap; text-overflow:ellipsis; overflow:hidden; font-size:.63rem; padding:.62rem 1px;
+  }
+}
+@media (max-width: 520px) { #jevents_body .cal_top_day_names td, #jevents_body .cal_top_day_names th { padding: .4rem 0; min-width:0; } #jevents_body .cal_daysnames span { display:block; width:100%; text-align:center; } }

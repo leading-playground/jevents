@@ -21,6 +21,13 @@ final class Files_EventLabInstallerScript
             || $db->setQuery('SELECT COUNT(*) FROM #__jevents_vevent')->loadResult()) {
             throw new RuntimeException('Event Lab requires an empty JEvents calendar in a new single-user CLI build.');
         }
+        // Keep the site menu above the calendar and the administrator login untouched.
+        $db->setQuery("UPDATE #__modules SET published=0 WHERE client_id=0 AND module='mod_login' AND position='sidebar-right'")->execute();
+        $db->setQuery("UPDATE #__modules SET position='menu', showtitle=0 WHERE client_id=0 AND module='mod_menu' AND position='sidebar-right'")->execute();
+        if (!copy(__DIR__ . '/user.css', JPATH_ROOT . '/media/templates/site/cassiopeia/css/user.css')) {
+            throw new RuntimeException('Could not install the Event Lab calendar stylesheet.');
+        }
+
         $admin = (int) $users[0];
         $category = new Category($db);
         $category->setCurrentUser($container->get(UserFactoryInterface::class)->loadUserById($admin));
@@ -46,6 +53,7 @@ final class Files_EventLabInstallerScript
         $params = json_decode($extension->params ?: '{}', true);
         $params['jevadmin'] = $admin;
         $params['com_calViewName'] = 'flat';
+        $params['com_calForceCatColorEventForm'] = 0;
         $params['icaltimezonelive'] = 'UTC';
         $extension->params = json_encode($params, JSON_THROW_ON_ERROR);
         $db->updateObject('#__extensions', $extension, 'extension_id');
