@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "sync": true,
+  "extensions": [
+    {
+      "deploy": "jevents",
+      "index": 0,
+      "source": {
+        "type": "manifest",
+        "element": "pkg_jevents",
+        "version": "3.7.3"
+      }
+    }
+  ]
+}

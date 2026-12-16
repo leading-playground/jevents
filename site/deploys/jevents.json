@@ -31,11 +31,11 @@
     ],
     "extensions": [
       {
-        "url": "https://jevents.leading.name/assets/packages/89aec9d5283d912b3f1f39c8bc76a53308b4e57c6b87c934f337c4163b8e07fb.zip",
+        "url": "https://raw.githubusercontent.com/leading-playground/jevents/dd5b5be5fab37ca251ba9d96e38d18af3ee6d3a9/site/packages/89aec9d5283d912b3f1f39c8bc76a53308b4e57c6b87c934f337c4163b8e07fb.zip",
         "sha256": "89aec9d5283d912b3f1f39c8bc76a53308b4e57c6b87c934f337c4163b8e07fb"
       },
       {
-        "url": "https://raw.githubusercontent.com/leading-playground/jevents/main/site/installer/eventlab-1.1.0.zip",
+        "url": "https://raw.githubusercontent.com/leading-playground/jevents/b8594edbcc0be606dc60e9b4bf6125c034f672d4/site/installer/eventlab-1.1.0.zip",
         "sha256": "518f27da595a3767ae154930a2c154160b9a27dd5189f3f92842f5495d8847b8"
       }
     ]
