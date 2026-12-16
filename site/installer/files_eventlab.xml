@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="file" method="upgrade">
+  <name>Event Lab workshops</name>
+  <version>1.0.0</version>
+  <license>GNU General Public License version 2 or later</license>
+  <description>Create two recurring workshops in a fresh JEvents 3.7.3 Playground snapshot.</description>
+  <scriptfile>script.php</scriptfile>
+  <fileset/>
+</extension>

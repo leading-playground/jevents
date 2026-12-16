@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "default": "jevents",
+  "deploys": [
+    {
+      "id": "jevents",
+      "title": "JEvents",
+      "joomla": [
+        "6"
+      ],
+      "file": "./jevents.json"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "brand": {
+    "name": "Event Lab",
+    "title": "Event Lab (JEvents demo)",
+    "productLabel": "EVENT LAB",
+    "footer": {
+      "company": "Event Lab",
+      "credit": "Independent JEvents demo",
+      "url": "https://github.com/leading-playground/jevents/tree/main/site#readme"
+    },
+    "description": "Try a recurring workshop and a photo walk on the JEvents calendar.",
+    "logo": "assets/logo.png",
+    "favicon": "assets/logo.png",
+    "colors": {
+      "dark": {
+        "header-start": "#092839",
+        "header-end": "#124C61",
+        "focus": "#A5F6EA"
+      },
+      "light": {
+        "header-start": "#E5F4FC",
+        "header-end": "#D4FCF1",
+        "focus": "#0D526D"
+      }
+    }
+  },
+  "features": {
+    "launchMedia": false,
+    "deployments": false,
+    "editor": false,
+    "database": false,
+    "settings": false,
+    "repositoryLinks": false,
+    "guides": false,
+    "backups": false,
+    "upload": false,
+    "download": false,
+    "credentials": false,
+    "share": false,
+    "mail": false,
+    "phpVersion": false,
+    "joomlaVersion": false,
+    "phpSettings": false
+  },
+  "defaults": {
+    "phpVersion": "8.4",
+    "immediate": true,
+    "toolbarReset": true
+  }
+}
